@@ -20,11 +20,16 @@ Plain static HTML/CSS — no build step. Hosted on Firebase Hosting (project `la
 ```
 public/
   index.html    # the hub page
+  privacidade.html  # privacy and cookies, for every site; linked from the cookie notice
   styles.css    # dark, responsive card layout
   favicon.png   # Poring sprite, rendered via ragassets (assets.latam-tools.com.br)
 firebase.json   # Hosting config
 .firebaserc     # default project = latam-tools
 ```
+
+Both pages load `lt.js` from [latam-tools-analytics](https://github.com/adsonpleal/latam-tools-analytics),
+which shows the cookie notice and, if accepted, records usage. `privacidade.html` describes what
+that script collects: **change one and the other has to follow**.
 
 The favicon is a Poring sprite generated through the
 [ragassets](https://github.com/adsonpleal/ragassets) gateway and committed to the repo:
