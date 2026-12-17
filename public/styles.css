@@ -251,3 +251,37 @@ body {
     transform: none;
   }
 }
+
+/* Cookie notice. Its words and behaviour come from lt.js, shared by every
+   latam-tools site; this dresses it as one of this page's cards. Both answers get
+   the same button, because refusing has to be as easy to see as accepting. */
+lt-consent::part(box) {
+  padding: 1.25rem 1.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+lt-consent::part(link) {
+  color: var(--accent);
+}
+
+lt-consent::part(button) {
+  padding: 0.6rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border-hover);
+  border-radius: 999px;
+  color: var(--text);
+}
+
+lt-consent::part(button):hover {
+  background: var(--surface-hover);
+}
+
+lt-consent::part(button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
